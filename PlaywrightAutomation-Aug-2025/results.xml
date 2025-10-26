@@ -1,0 +1,28 @@
+<testsuites id="" name="" tests="4" failures="0" skipped="0" errors="0" time="0.5285569999999999">
+<testsuite name="ReportersTest.spec.js" timestamp="2025-09-14T17:30:35.605Z" hostname="chromium" tests="4" failures="0" skipped="0" time="0.015" errors="0">
+<testcase name="Reports in Playwright" classname="ReportersTest.spec.js" time="0.008">
+<system-out>
+<![CDATA[This is a test to generate reports in Playwright
+]]>
+</system-out>
+</testcase>
+<testcase name="Reports in Playwright-2" classname="ReportersTest.spec.js" time="0.003">
+<system-out>
+<![CDATA[This is a test to generate reports in Playwright-2
+]]>
+</system-out>
+</testcase>
+<testcase name="Reports in Playwright-3" classname="ReportersTest.spec.js" time="0.002">
+<system-out>
+<![CDATA[This is a test to generate reports in Playwright-3
+]]>
+</system-out>
+</testcase>
+<testcase name="Reports in Playwright-4" classname="ReportersTest.spec.js" time="0.002">
+<system-out>
+<![CDATA[This is a test to generate reports in Playwright-4
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
